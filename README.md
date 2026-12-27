@@ -16,6 +16,11 @@ peak close exits between rebalances, with a 6-bar re-entry cooldown.
 Signals use only bars already seen; orders fill at the next bar's open.
 A small pace trade keeps fills ahead of the minimum-trades guardrail.
 
+On the kit's 136-bar dev window (local fill simulation, 15 bps cost):
+-0.10% net vs -8.51% equal-weight buy-and-hold, 23 trades, 2.6% max
+drawdown. Rolling fresh-start 72-bar windows: mean -0.20%, beating
+buy-and-hold in 7 of 9, at least 9 trades in every window.
+
 ## Run it
 
 ```sh
